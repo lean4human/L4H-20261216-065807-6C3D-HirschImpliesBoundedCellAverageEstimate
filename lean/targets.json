@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-065807-6C3D-HirschImpliesBoundedCellAverageEstimate",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "1e2020aa1d0b5c0463f4696de919356f8a998eba28375cd9617d45184d1217d8",
+      "source": {
+        "revision": "cfce110b85cedf2b184c4dff63e1779de6cf2bab",
+        "path": "README.md",
+        "sha256": "aac0acaaf264b576becb8891f71ed2b78f1590e77c16ef0b9504886073f35e1c",
+        "authors": [
+          "Antoine Deza",
+          "Tamás Terlaky",
+          "Yuriy Zinchenko"
+        ],
+        "locator": "Open Problem Garden, node 605, Discussion, conditional upper bound",
+        "prior_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko prove the conditional estimate in Proposition 3.1 by counting facets of bounded cells."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $d\\ge1$ and $n\\ge d+1$, if the Hirsch bound holds for all bounded full-dimensional polytopes in dimension $d$, then the greatest mean diameter satisfies $\\Delta(d,n)\\le d+2d/(n-1)$.",
+          "title": "Hirsch bound and the mean diameter of bounded cells",
+          "value": "In any dimension satisfying the premise the excess over the dimension is at most twice the dimension divided by one less than the plane count."
+        },
+        "zh": {
+          "statement": "设 $d\\ge1$ 且 $n\\ge d+1$。若第 $d$ 维所有满维有界多胞体都满足 Hirsch 界，则最大平均直径满足 $\\Delta(d,n)\\le d+2d/(n-1)$。",
+          "title": "Hirsch 界对有界胞腔平均直径的推论",
+          "value": "在满足前提的维数中，超过维数的部分至多为维数的两倍除以超平面数减一。"
+        }
+      }
+    }
+  }
 }
