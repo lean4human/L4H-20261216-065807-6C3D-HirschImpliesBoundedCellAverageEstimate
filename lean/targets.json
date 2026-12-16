@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "1e2020aa1d0b5c0463f4696de919356f8a998eba28375cd9617d45184d1217d8",
-      "source": {
-        "revision": "cfce110b85cedf2b184c4dff63e1779de6cf2bab",
-        "path": "README.md",
-        "sha256": "aac0acaaf264b576becb8891f71ed2b78f1590e77c16ef0b9504886073f35e1c",
-        "authors": [
-          "Antoine Deza",
-          "Tamás Terlaky",
-          "Yuriy Zinchenko"
-        ],
-        "locator": "Open Problem Garden, node 605, Discussion, conditional upper bound",
-        "prior_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko prove the conditional estimate in Proposition 3.1 by counting facets of bounded cells."
-      },
       "reading": {
         "en": {
           "statement": "For $d\\ge1$ and $n\\ge d+1$, if the Hirsch bound holds for all bounded full-dimensional polytopes in dimension $d$, then the greatest mean diameter satisfies $\\Delta(d,n)\\le d+2d/(n-1)$.",
@@ -37,7 +23,45 @@
           "title": "Hirsch 界对有界胞腔平均直径的推论",
           "value": "在满足前提的维数中，超过维数的部分至多为维数的两倍除以超平面数减一。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "No denominator vanishes. The premise is used only as a hypothesis within a fixed dimension.",
+        "correspondence": {
+          "conclusion": "For $d\\ge1$ and $n\\ge d+1$, if the Hirsch bound holds for all bounded full-dimensional polytopes in dimension $d$, then the greatest mean diameter satisfies $\\Delta(d,n)\\le d+2d/(n-1)$.",
+          "correspondence": "Every bounded full-dimensional polytope has a strict feasible point in its facet description. Counting all m nonzero inequalities allows redundant ones, which only weakens the bound. Quantifying over all descriptions includes irredundant descriptions. The conclusion uses an attained maximum.",
+          "definitions": "Linear forms and thresholds specify affine hyperplanes. Sign vectors give intersections of open halfspaces. A nonempty intersection is convex, and different sign vectors cannot belong to one component. Interpolation toward a strict witness approximates every point satisfying the weak inequalities. Thus the weak region is the closure. A common coordinate bound expresses boundedness. In a convex set a nonextreme point is the midpoint of a shorter nondegenerate segment. Two distinct extreme points are adjacent when an exposed face equals their segment. The zero functional admits the whole interval in dimension one. A bounded full-dimensional polytope has a finite connected edge graph, so the least natural path bound exists. The number of bounded cells is positive by the binomial count.",
+          "hypotheses": "In real affine space take nonzero normals. Every choice of $d$ hyperplanes meets at a unique point and no $d+1$ meet. Count closures of bounded components of the complement. Cell diameter counts edges on a shortest path, maximized over pairs of vertices. Give all bounded cells equal weight. Maximize over all such arrangements with the given plane count and dimension. The Hirsch hypothesis bounds the graph diameter of every bounded full-dimensional intersection of $m$ halfspaces by $m-d$.",
+          "reviewer": "site-review-9jpB1-GDzrx_6hLWuPD_COKbMnakodVWNhT4u_-XOlk",
+          "scope": "No denominator vanishes. The premise is used only as a hypothesis within a fixed dimension.",
+          "source_statement": "For $d\\ge1$ and $n\\ge d+1$, if the Hirsch bound holds for all bounded full-dimensional polytopes in dimension $d$, then the greatest mean diameter satisfies $\\Delta(d,n)\\le d+2d/(n-1)$."
+        },
+        "dependencies": "Real linear maps, sign vectors and finite sets. The cell graphs are finite and connected. A vertex is determined by d active planes, so the possible diameters and hence the possible means at fixed d and n form a finite set.",
+        "domains": "Real arrangements of n hyperplanes in positive dimension d with n at least d+1.",
+        "evidence": {
+          "audit_sha256": "551aa590fcbaefad03377324fdf225f48f0f6a9bd8e6710987ac9255d18b9694",
+          "owner_pull_request": 1,
+          "proposal_sha256": "32efa71f2b27afce8e9f7407aa044b27d9cd2a433301e6c82c14dc17a41982f0"
+        },
+        "nonvacuity": "For distinct parameters t, setting the polynomial with coordinate coefficients of degrees zero to d-1 equal to t raised to d gives an arrangement by Vandermonde interpolation and the root bound.",
+        "preparer": "site-publication-cfce110b85cedf2b184c4dff63e1779de6cf2bab",
+        "reviewer": "site-review-9jpB1-GDzrx_6hLWuPD_COKbMnakodVWNhT4u_-XOlk",
+        "source_sha256": "aac0acaaf264b576becb8891f71ed2b78f1590e77c16ef0b9504886073f35e1c",
+        "target_digest": "1e2020aa1d0b5c0463f4696de919356f8a998eba28375cd9617d45184d1217d8"
+      },
+      "source": {
+        "authors": [
+          "Antoine Deza",
+          "Tamás Terlaky",
+          "Yuriy Zinchenko"
+        ],
+        "locator": "Open Problem Garden, node 605, Discussion, conditional upper bound",
+        "path": "README.md",
+        "prior_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko prove the conditional estimate in Proposition 3.1 by counting facets of bounded cells.",
+        "revision": "cfce110b85cedf2b184c4dff63e1779de6cf2bab",
+        "sha256": "aac0acaaf264b576becb8891f71ed2b78f1590e77c16ef0b9504886073f35e1c"
+      },
+      "state": "ready",
+      "target_digest": "1e2020aa1d0b5c0463f4696de919356f8a998eba28375cd9617d45184d1217d8"
     }
   }
 }
