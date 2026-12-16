@@ -1,0 +1,89 @@
+{
+  "clauses": [
+    {
+      "excerpt": "If the conjecture of Hirsch holds",
+      "id": "conditional",
+      "lean_fragment": "hirsch605 d →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\Delta_{\\mathcal{A}}(d,n)",
+      "id": "maximum",
+      "lean_fragment": "maximum605 d n u",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "d+\\frac{2d}{n-1}",
+      "id": "bound",
+      "lean_fragment": "u ≤ (d : ℝ) + 2*d/((n : ℝ)-1)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-cfce110b85cedf2b184c4dff63e1779de6cf2bab",
+  "reading": {
+    "en": {
+      "contribution": "In any dimension satisfying the premise the excess over the dimension is at most twice the dimension divided by one less than the plane count.",
+      "credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko prove the conditional estimate in Proposition 3.1 by counting facets of bounded cells.",
+      "motivation": "How far does a diameter bound in terms of the number of facets go after averaging over cells?",
+      "statement": "For $d\\ge1$ and $n\\ge d+1$, if the Hirsch bound holds for all bounded full-dimensional polytopes in dimension $d$, then the greatest mean diameter satisfies $\\Delta(d,n)\\le d+2d/(n-1)$.",
+      "title": "Hirsch bound and the mean diameter of bounded cells"
+    },
+    "zh": {
+      "contribution": "在满足前提的维数中，超过维数的部分至多为维数的两倍除以超平面数减一。",
+      "credit": "Antoine Deza、Tamás Terlaky 和 Yuriy Zinchenko 在命题 3.1 中对有界胞腔的面计数，证明了这个条件上界。",
+      "motivation": "按面数给出的直径界在对胞腔取平均后能得到什么结论？",
+      "statement": "设 $d\\ge1$ 且 $n\\ge d+1$。若第 $d$ 维所有满维有界多胞体都满足 Hirsch 界，则最大平均直径满足 $\\Delta(d,n)\\le d+2d/(n-1)$。",
+      "title": "Hirsch 界对有界胞腔平均直径的推论"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-065807-6C3D-HirschImpliesBoundedCellAverageEstimate",
+  "review_scope": {
+    "boundary_cases": "No denominator vanishes. The premise is used only as a hypothesis within a fixed dimension.",
+    "correspondence": {
+      "conclusion": "For $d\\ge1$ and $n\\ge d+1$, if the Hirsch bound holds for all bounded full-dimensional polytopes in dimension $d$, then the greatest mean diameter satisfies $\\Delta(d,n)\\le d+2d/(n-1)$.",
+      "correspondence": "Every bounded full-dimensional polytope has a strict feasible point in its facet description. Counting all m nonzero inequalities allows redundant ones, which only weakens the bound. Quantifying over all descriptions includes irredundant descriptions. The conclusion uses an attained maximum.",
+      "definitions": "Linear forms and thresholds specify affine hyperplanes. Sign vectors give intersections of open halfspaces. A nonempty intersection is convex, and different sign vectors cannot belong to one component. Interpolation toward a strict witness approximates every point satisfying the weak inequalities. Thus the weak region is the closure. A common coordinate bound expresses boundedness. In a convex set a nonextreme point is the midpoint of a shorter nondegenerate segment. Two distinct extreme points are adjacent when an exposed face equals their segment. The zero functional admits the whole interval in dimension one. A bounded full-dimensional polytope has a finite connected edge graph, so the least natural path bound exists. The number of bounded cells is positive by the binomial count.",
+      "hypotheses": "In real affine space take nonzero normals. Every choice of $d$ hyperplanes meets at a unique point and no $d+1$ meet. Count closures of bounded components of the complement. Cell diameter counts edges on a shortest path, maximized over pairs of vertices. Give all bounded cells equal weight. Maximize over all such arrangements with the given plane count and dimension. The Hirsch hypothesis bounds the graph diameter of every bounded full-dimensional intersection of $m$ halfspaces by $m-d$.",
+      "reviewer": "site-review-9jpB1-GDzrx_6hLWuPD_COKbMnakodVWNhT4u_-XOlk",
+      "scope": "No denominator vanishes. The premise is used only as a hypothesis within a fixed dimension.",
+      "source_statement": "For $d\\ge1$ and $n\\ge d+1$, if the Hirsch bound holds for all bounded full-dimensional polytopes in dimension $d$, then the greatest mean diameter satisfies $\\Delta(d,n)\\le d+2d/(n-1)$."
+    },
+    "dependencies": "Real linear maps, sign vectors and finite sets. The cell graphs are finite and connected. A vertex is determined by d active planes, so the possible diameters and hence the possible means at fixed d and n form a finite set.",
+    "domains": "Real arrangements of n hyperplanes in positive dimension d with n at least d+1.",
+    "nonvacuity": "For distinct parameters t, setting the polynomial with coordinate coefficients of degrees zero to d-1 equal to t raised to d gives an arrangement by Vandermonde interpolation and the root bound.",
+    "preparer": "site-publication-cfce110b85cedf2b184c4dff63e1779de6cf2bab",
+    "reviewer": "site-review-9jpB1-GDzrx_6hLWuPD_COKbMnakodVWNhT4u_-XOlk",
+    "source_sha256": "aac0acaaf264b576becb8891f71ed2b78f1590e77c16ef0b9504886073f35e1c",
+    "target_digest": "1e2020aa1d0b5c0463f4696de919356f8a998eba28375cd9617d45184d1217d8"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Antoine Deza",
+      "Tamás Terlaky",
+      "Yuriy Zinchenko"
+    ],
+    "locator": "Open Problem Garden, node 605, Discussion, conditional upper bound",
+    "path": "README.md",
+    "prior_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko prove the conditional estimate in Proposition 3.1 by counting facets of bounded cells.",
+    "revision": "cfce110b85cedf2b184c4dff63e1779de6cf2bab",
+    "sha256": "aac0acaaf264b576becb8891f71ed2b78f1590e77c16ef0b9504886073f35e1c"
+  },
+  "source_digest": "aac0acaaf264b576becb8891f71ed2b78f1590e77c16ef0b9504886073f35e1c",
+  "sources": {
+    "README.md": {
+      "sha256": "aac0acaaf264b576becb8891f71ed2b78f1590e77c16ef0b9504886073f35e1c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Data.Nat.Choose.Basic\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Data.Fintype.Pi\nimport Mathlib.Data.Fintype.Powerset\nimport Mathlib.LinearAlgebra.Dimension.Finrank\nimport Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs\nimport Mathlib.Order.Lattice.Nat\n\nabbrev E605 (d : ℕ) := Fin d → ℝ\nabbrev Forms605 (d n : ℕ) := Fin n → (E605 d →ₗ[ℝ] ℝ)\n\ndef simple605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ) : Prop :=\n  (∀ i, a i ≠ 0) ∧\n  (∀ T : Finset (Fin n), T.card = d → ∃! x : E605 d, ∀ i ∈ T, a i x = b i) ∧\n  (∀ T : Finset (Fin n), T.card = d+1 → ¬ ∃ x : E605 d, ∀ i ∈ T, a i x = b i)\n\ndef region605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ)\n    (s : Fin n → Bool) : Set (E605 d) :=\n  {x | ∀ i, if s i then a i x ≤ b i else b i ≤ a i x}\n\ndef bounded605 {d : ℕ} (P : Set (E605 d)) : Prop :=\n  ∃ r : ℝ, ∀ x ∈ P, ∀ j, |x j| ≤ r\n\nnoncomputable def cells605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ) :\n    Finset (Fin n → Bool) := by\n  classical\n  exact Finset.univ.filter fun s =>\n    (∃ x : E605 d, ∀ i, if s i then a i x < b i else b i < a i x) ∧\n    bounded605 (region605 a b s)\n\ndef vertex605 {d : ℕ} (P : Set (E605 d)) (x : E605 d) : Prop :=\n  x ∈ P ∧ ∀ y ∈ P, ∀ z ∈ P, x + x = y + z → y = z\n\ndef edge605 {d : ℕ} (P : Set (E605 d)) (x y : E605 d) : Prop :=\n  x ≠ y ∧ ∃ L : E605 d →ₗ[ℝ] ℝ, L y = L x ∧\n    (∀ z ∈ P, L z ≤ L x) ∧\n    ∀ z ∈ P, L z = L x → ∃ t : ℝ, 0 ≤ t ∧ t ≤ 1 ∧ z = (1 - t) • x + t • y\n\nnoncomputable def diam605 {d : ℕ} (P : Set (E605 d)) : ℕ :=\n  sInf {k : ℕ | ∀ x y, vertex605 P x → vertex605 P y →\n    ∃ r : ℕ, r ≤ k ∧ ∃ w : ℕ → E605 d, w 0 = x ∧ w r = y ∧\n      (∀ j ≤ r, vertex605 P (w j)) ∧ ∀ j < r, edge605 P (w j) (w (j+1))}\n\nnoncomputable def avg605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ) : ℝ :=\n  (∑ s ∈ cells605 a b, (diam605 (region605 a b s) : ℝ)) / (cells605 a b).card\n\ndef maximum605 (d n : ℕ) (u : ℝ) : Prop :=\n  (∀ (a : Forms605 d n) (b : Fin n → ℝ), simple605 a b → avg605 a b ≤ u) ∧\n  ∃ (a : Forms605 d n) (b : Fin n → ℝ), simple605 a b ∧ avg605 a b = u\n\ndef hirsch605 (d : ℕ) : Prop :=\n  ∀ (m : ℕ) (a : Forms605 d m) (b : Fin m → ℝ),\n    (∀ i, a i ≠ 0) → (∃ x, ∀ i, a i x < b i) →\n    bounded605 (region605 a b (fun _ => true)) →\n    diam605 (region605 a b (fun _ => true)) + d ≤ m\n\ndef wishpool_target_prop : Prop :=\n  ∀ d n : ℕ, 1 ≤ d → d+1 ≤ n → hirsch605 d →\n    ∃ u : ℝ, maximum605 d n u ∧ u ≤ (d : ℝ) + 2*d/((n : ℝ)-1)",
+    "state": "preparing",
+    "target_digest": "1e2020aa1d0b5c0463f4696de919356f8a998eba28375cd9617d45184d1217d8"
+  },
+  "target_id": "proposition"
+}

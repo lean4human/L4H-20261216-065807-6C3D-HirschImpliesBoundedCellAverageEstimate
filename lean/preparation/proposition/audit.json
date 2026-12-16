@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At dimension one and two points the asserted upper estimate is three.",
+      "clause": "conditional",
+      "conclusion": "Strict feasibility ensures full dimension and redundant halfspaces only weaken the assumed estimate. The largest average exists since only finitely many face incidences are possible for fixed size.",
+      "definitions": "The dimension specific Hirsch premise precedes the entire estimate.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Distinct real parameters give Vandermonde normals and offsets of degree equal to the dimension, ensuring simple arrangements.",
+      "quantifiers": "The Hirsch assumption is quantified over bounded full dimensional intersections at fixed dimension.",
+      "scope_and_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko prove the conditional estimate in Proposition 3.1 by counting facets of bounded cells.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At dimension one and two points the asserted upper estimate is three.",
+      "clause": "maximum",
+      "conclusion": "Strict feasibility ensures full dimension and redundant halfspaces only weaken the assumed estimate. The largest average exists since only finitely many face incidences are possible for fixed size.",
+      "definitions": "A single arrangement must attain the common upper envelope.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Distinct real parameters give Vandermonde normals and offsets of degree equal to the dimension, ensuring simple arrangements.",
+      "quantifiers": "The Hirsch assumption is quantified over bounded full dimensional intersections at fixed dimension.",
+      "scope_and_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko prove the conditional estimate in Proposition 3.1 by counting facets of bounded cells.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At dimension one and two points the asserted upper estimate is three.",
+      "clause": "bound",
+      "conclusion": "Strict feasibility ensures full dimension and redundant halfspaces only weaken the assumed estimate. The largest average exists since only finitely many face incidences are possible for fixed size.",
+      "definitions": "The correction divides twice the dimension by the number of planes less one.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Distinct real parameters give Vandermonde normals and offsets of degree equal to the dimension, ensuring simple arrangements.",
+      "quantifiers": "The Hirsch assumption is quantified over bounded full dimensional intersections at fixed dimension.",
+      "scope_and_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko prove the conditional estimate in Proposition 3.1 by counting facets of bounded cells.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "32efa71f2b27afce8e9f7407aa044b27d9cd2a433301e6c82c14dc17a41982f0",
+  "repository": "lean4human/L4H-20261216-065807-6C3D-HirschImpliesBoundedCellAverageEstimate",
+  "reviewer_operation": "site-review-9jpB1-GDzrx_6hLWuPD_COKbMnakodVWNhT4u_-XOlk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "DTZ Proposition 3.1 counts incidences with bounded facets. The Hirsch premise is applied in the given dimension to each cell. Strict feasibility ensures full dimension and redundant halfspaces only weaken the assumed estimate. The largest average exists since only finitely many face incidences are possible for fixed size.",
+  "source_digest": "aac0acaaf264b576becb8891f71ed2b78f1590e77c16ef0b9504886073f35e1c",
+  "target_id": "proposition"
+}
